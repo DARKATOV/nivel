@@ -1,0 +1,16 @@
+{
+  "name": "vereda",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vereda: guía gratuita de los parques nacionales de España con mapa 3D, tiempo de montaña, historia y refugios",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test \"tests/unit/*.test.js\""
+  },
+  "author": "Antonio Leonardo Pérez Pereira",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  }
+}
