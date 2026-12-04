@@ -1,0 +1,27 @@
+Copyright (c) 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados.
+All rights reserved.
+
+El nombre «Vereda», el diseño, el código fuente, los textos propios, los gráficos y la
+documentación de este repositorio son propiedad exclusiva de Antonio Leonardo Pérez Pereira.
+
+Se permite consultar el código y usar la web publicada con fines personales e informativos.
+No se concede ninguna otra licencia: queda prohibido copiar, modificar, distribuir, publicar,
+sublicenciar, vender o crear obras derivadas, total o parcialmente, sin autorización previa y por
+escrito del titular.
+
+The name "Vereda", the design, source code, original texts, graphics and documentation in this
+repository are the exclusive property of Antonio Leonardo Pérez Pereira. You may read the code and
+use the published website for personal, informational purposes. No other licence is granted:
+copying, modifying, distributing, publishing, sublicensing, selling or creating derivative works, in
+whole or in part, requires the prior written permission of the owner.
+
+Datos de terceros / third-party data, which keep their own licences:
+- Red de Parques Nacionales, Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO):
+  datos oficiales de los parques, resumidos y citados con enlace a la fuente.
+- Instituto Geográfico Nacional (IGN): mapa base y ortofoto PNOA, CC BY 4.0.
+- Open-Meteo: previsión meteorológica, CC BY 4.0.
+- OpenStreetMap: situación de lugares y refugios, ODbL.
+- Terrain Tiles (AWS Open Data): modelo de relieve.
+- MapLibre GL JS: biblioteca de mapas, licencia BSD-3-Clause, cargada desde su CDN.
+
+Contacto: https://atoperez.dev
