@@ -316,3 +316,5 @@ button.ghost { background: none; color: var(--moss); }
 [hidden] { display: none !important; }
 .card .chip { align-self: flex-start; }
 .credit:empty { display: none; }
+.sp-photo { overflow: hidden; }
+.sp-photo img, .sp-photo .ph { position: absolute; inset: 0; }
