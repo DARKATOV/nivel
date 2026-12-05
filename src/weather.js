@@ -159,7 +159,7 @@ export function wireCalculator(form, out) {
       dl.append(dt, dd);
     }
     const verdict = [];
-    verdict.push(e.inCloud ? `Es probable que a ${v.toM.toLocaleString('es-ES')} m estés dentro de la nube: poca visibilidad, lleva GPS y no salgas del sendero.` : 'El destino queda probablemente por encima o fuera de la base de las nubes.');
+    verdict.push(e.inCloud ? `Es probable que a ${v.toM.toLocaleString('es-ES')} m estés dentro de la nube: poca visibilidad, lleva GPS y no salgas del sendero.` : `A ${v.toM.toLocaleString('es-ES')} m quedarías por debajo de la base de las nubes estimada (${Math.round(e.cloudBaseM).toLocaleString('es-ES')} m): si hay nubes, deberían quedar por encima de ti.`);
     if (e.temp <= 0) verdict.push('Habrá temperaturas bajo cero: valora crampones y ropa de abrigo.');
     if (e.feelsLike < e.temp - 3) verdict.push('El viento hará que la sensación sea bastante más fría.');
     out.querySelector('.calc-verdict').textContent = verdict.join(' ');
