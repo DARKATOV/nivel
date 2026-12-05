@@ -1,4 +1,5 @@
 {
+  "rights": "© 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados sobre la selección, la estructura y los textos propios de este conjunto de datos de Nivel. Los datos de terceros conservan su licencia y se citan en «source».",
   "park": "picos-de-europa",
   "source": "Valores naturales del parque (Red de Parques Nacionales, MITECO) y recomendaciones generales de observación responsable. Fotos: Wikimedia Commons, a través de Wikipedia.",
   "sourceUrl": "https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/picos-europa/valores-naturales.html",
@@ -11,20 +12,170 @@
     "muy-baja": "Muy baja"
   },
   "species": [
-    { "id": "rebeco", "name": "Rebeco cantábrico", "scientific": "Rupicapra pyrenaica parva", "group": "Mamífero", "wiki": "Rupicapra_pyrenaica", "chance": "alta", "where": "Roquedos y praderas de altura; en invierno baja al bosque. Fácil de ver en Áliva, Urriellu y los Lagos.", "act": "Míralo con prismáticos y sin acercarte. No le cortes el paso hacia la roca, no lances piedras y lleva al perro atado: un susto en una pared puede ser mortal para el animal.", "facts": "Es el mamífero más característico del parque. Machos y hembras tienen cuernos cortos y ganchudos." },
-    { "id": "buitre", "name": "Buitre leonado", "scientific": "Gyps fulvus", "group": "Ave", "wiki": "Griffon_vulture", "chance": "alta", "where": "Planeando sobre cortados y valles en días de sol; cría en los cantiles.", "act": "Disfrútalo en vuelo. No te acerques a los cortados con nidos ni vueles drones: en el parque necesitan autorización.", "facts": "Carroñero que limpia el monte de animales muertos; es inofensivo para las personas." },
-    { "id": "chova", "name": "Chova piquigualda", "scientific": "Pyrrhocorax graculus", "group": "Ave", "wiki": "Alpine_chough", "chance": "alta", "where": "Cumbres, collados y alrededores de los refugios, en bandos ruidosos.", "act": "No le des comida aunque se acerque: alterar su dieta la perjudica. Guarda bien tus restos.", "facts": "Córvido negro de pico amarillo y patas rojas, muy acrobático en el viento." },
-    { "id": "corzo", "name": "Corzo", "scientific": "Capreolus capreolus", "group": "Mamífero", "wiki": "Capreolus_capreolus", "chance": "media", "where": "Bordes de bosque y praderías, sobre todo al amanecer y al atardecer.", "act": "Quédate quieto y en silencio. Si ves una cría sola no la toques: la madre está cerca. Conduce despacio al anochecer.", "facts": "El cérvido más pequeño de la península; ladra cuando se alarma." },
-    { "id": "jabali", "name": "Jabalí", "scientific": "Sus scrofa", "group": "Mamífero", "wiki": "Sus_scrofa", "chance": "media", "where": "Bosques y praderas bajas; ves sus hozaduras más que al animal.", "act": "Apártate despacio y déjale una salida. No te acerques a hembras con rayones (crías) ni le des comida.", "facts": "Busca raíces e invertebrados levantando el suelo." },
-    { "id": "zorro", "name": "Zorro", "scientific": "Vulpes vulpes", "group": "Mamífero", "wiki": "Red_fox", "chance": "media", "where": "En cualquier ambiente, a veces cerca de aparcamientos y refugios.", "act": "No lo alimentes: se acostumbra a la gente y acaba atropellado o enfermo.", "facts": "Oportunista y adaptable; caza pequeños roedores en las praderas." },
-    { "id": "aguila-real", "name": "Águila real", "scientific": "Aquila chrysaetos", "group": "Ave", "wiki": "Golden_eagle", "chance": "media", "where": "Grandes cortados y valles abiertos de los tres macizos.", "act": "Obsérvala a distancia y no busques sus nidos: las molestias en primavera hacen fracasar la cría.", "facts": "La gran rapaz de los Picos; caza liebres, rebecos jóvenes y aves." },
-    { "id": "triton", "name": "Tritón alpino", "scientific": "Ichthyosaura alpestris", "group": "Anfibio", "wiki": "Alpine_newt", "chance": "media", "where": "Lagunas y charcas de montaña en primavera y verano.", "act": "No lo cojas ni lo cambies de charca, y no te bañes con cremas o jabón en las lagunas.", "facts": "En la península solo vive en la Cordillera Cantábrica y zonas cercanas." },
-    { "id": "pito-negro", "name": "Pito negro", "scientific": "Dryocopus martius", "group": "Ave", "wiki": "Black_woodpecker", "chance": "baja", "where": "Hayedos maduros; es más fácil oírlo que verlo.", "act": "No dejes el sendero para buscarlo. Respetar los árboles viejos y muertos es respetar su casa.", "facts": "El pájaro carpintero más grande de Europa, negro con un píleo rojo." },
-    { "id": "treparriscos", "name": "Treparriscos", "scientific": "Tichodroma muraria", "group": "Ave", "wiki": "Wallcreeper", "chance": "baja", "where": "Paredes calizas, en alta montaña en verano y más abajo en invierno.", "act": "Búscalo con prismáticos en las paredes; no lo molestes en zonas de escalada con nido.", "facts": "Pequeño, gris, con alas rojas que abre como una mariposa." },
-    { "id": "vibora", "name": "Víbora de Seoane", "scientific": "Vipera seoanei", "group": "Reptil", "wiki": "Vipera_seoanei", "chance": "baja", "where": "Praderas, bordes de muros y pedreras soleadas.", "act": "Mira dónde pones las manos al trepar o sentarte y no la toques. Si hay mordedura: calma, inmoviliza la zona y llama al 112. Nada de cortes, succiones ni torniquetes.", "facts": "Víbora del norte peninsular; huye si se la deja tranquila." },
-    { "id": "quebrantahuesos", "name": "Quebrantahuesos", "scientific": "Gypaetus barbatus", "group": "Ave", "wiki": "Bearded_vulture", "chance": "baja", "where": "Grandes cortados de alta montaña.", "act": "Si ves uno, mantén la distancia y apunta el lugar y la hora: la guardería del parque agradece los avistamientos.", "facts": "Desapareció de los Picos y se está reintroduciendo; se alimenta sobre todo de huesos." },
-    { "id": "lobo", "name": "Lobo ibérico", "scientific": "Canis lupus signatus", "group": "Mamífero", "wiki": "Iberian_wolf", "chance": "muy-baja", "where": "Todo el parque; verás antes sus huellas o excrementos que al animal.", "act": "Evita al lobo: no lo sigas ni le ofrezcas comida. Si se acerca, hazte grande, habla alto y retírate despacio sin darle la espalda. Lleva al perro atado.", "facts": "Esquivo y activo sobre todo de noche; tiene un papel clave en el equilibrio del ecosistema." },
-    { "id": "oso", "name": "Oso pardo cantábrico", "scientific": "Ursus arctos", "group": "Mamífero", "wiki": "Cantabrian_brown_bear", "chance": "muy-baja", "where": "Presencia ocasional, sobre todo en los bosques de los extremos del parque.", "act": "No te acerques nunca. Retírate despacio por donde viniste, hablando con calma; no corras ni te interpongas entre una osa y sus crías. Avisa a la guardería del parque.", "facts": "Especie protegida que se recupera poco a poco en la Cordillera Cantábrica." },
-    { "id": "urogallo", "name": "Urogallo cantábrico", "scientific": "Tetrao urogallus cantabricus", "group": "Ave", "wiki": "Cantabrian_capercaillie", "chance": "muy-baja", "where": "Hayedos y robledales de montaña.", "act": "No lo busques. En primavera no salgas de los caminos ni hagas ruido en los bosques: cualquier molestia en el celo le afecta.", "facts": "Ligado a los hayedos y amenazado de extinción; quedan muy pocos ejemplares." }
+    {
+      "id": "rebeco",
+      "name": "Rebeco cantábrico",
+      "scientific": "Rupicapra pyrenaica parva",
+      "group": "Mamífero",
+      "wiki": "Rupicapra_pyrenaica",
+      "chance": "alta",
+      "where": "Roquedos y praderas de altura; en invierno baja al bosque. Fácil de ver en Áliva, Urriellu y los Lagos.",
+      "act": "Míralo con prismáticos y sin acercarte. No le cortes el paso hacia la roca, no lances piedras y lleva al perro atado: un susto en una pared puede ser mortal para el animal.",
+      "facts": "Es el mamífero más característico del parque. Machos y hembras tienen cuernos cortos y ganchudos."
+    },
+    {
+      "id": "buitre",
+      "name": "Buitre leonado",
+      "scientific": "Gyps fulvus",
+      "group": "Ave",
+      "wiki": "Griffon_vulture",
+      "chance": "alta",
+      "where": "Planeando sobre cortados y valles en días de sol; cría en los cantiles.",
+      "act": "Disfrútalo en vuelo. No te acerques a los cortados con nidos ni vueles drones: en el parque necesitan autorización.",
+      "facts": "Carroñero que limpia el monte de animales muertos; es inofensivo para las personas."
+    },
+    {
+      "id": "chova",
+      "name": "Chova piquigualda",
+      "scientific": "Pyrrhocorax graculus",
+      "group": "Ave",
+      "wiki": "Alpine_chough",
+      "chance": "alta",
+      "where": "Cumbres, collados y alrededores de los refugios, en bandos ruidosos.",
+      "act": "No le des comida aunque se acerque: alterar su dieta la perjudica. Guarda bien tus restos.",
+      "facts": "Córvido negro de pico amarillo y patas rojas, muy acrobático en el viento."
+    },
+    {
+      "id": "corzo",
+      "name": "Corzo",
+      "scientific": "Capreolus capreolus",
+      "group": "Mamífero",
+      "wiki": "Capreolus_capreolus",
+      "chance": "media",
+      "where": "Bordes de bosque y praderías, sobre todo al amanecer y al atardecer.",
+      "act": "Quédate quieto y en silencio. Si ves una cría sola no la toques: la madre está cerca. Conduce despacio al anochecer.",
+      "facts": "El cérvido más pequeño de la península; ladra cuando se alarma."
+    },
+    {
+      "id": "jabali",
+      "name": "Jabalí",
+      "scientific": "Sus scrofa",
+      "group": "Mamífero",
+      "wiki": "Sus_scrofa",
+      "chance": "media",
+      "where": "Bosques y praderas bajas; ves sus hozaduras más que al animal.",
+      "act": "Apártate despacio y déjale una salida. No te acerques a hembras con rayones (crías) ni le des comida.",
+      "facts": "Busca raíces e invertebrados levantando el suelo."
+    },
+    {
+      "id": "zorro",
+      "name": "Zorro",
+      "scientific": "Vulpes vulpes",
+      "group": "Mamífero",
+      "wiki": "Red_fox",
+      "chance": "media",
+      "where": "En cualquier ambiente, a veces cerca de aparcamientos y refugios.",
+      "act": "No lo alimentes: se acostumbra a la gente y acaba atropellado o enfermo.",
+      "facts": "Oportunista y adaptable; caza pequeños roedores en las praderas."
+    },
+    {
+      "id": "aguila-real",
+      "name": "Águila real",
+      "scientific": "Aquila chrysaetos",
+      "group": "Ave",
+      "wiki": "Golden_eagle",
+      "chance": "media",
+      "where": "Grandes cortados y valles abiertos de los tres macizos.",
+      "act": "Obsérvala a distancia y no busques sus nidos: las molestias en primavera hacen fracasar la cría.",
+      "facts": "La gran rapaz de los Picos; caza liebres, rebecos jóvenes y aves."
+    },
+    {
+      "id": "triton",
+      "name": "Tritón alpino",
+      "scientific": "Ichthyosaura alpestris",
+      "group": "Anfibio",
+      "wiki": "Alpine_newt",
+      "chance": "media",
+      "where": "Lagunas y charcas de montaña en primavera y verano.",
+      "act": "No lo cojas ni lo cambies de charca, y no te bañes con cremas o jabón en las lagunas.",
+      "facts": "En la península solo vive en la Cordillera Cantábrica y zonas cercanas."
+    },
+    {
+      "id": "pito-negro",
+      "name": "Pito negro",
+      "scientific": "Dryocopus martius",
+      "group": "Ave",
+      "wiki": "Black_woodpecker",
+      "chance": "baja",
+      "where": "Hayedos maduros; es más fácil oírlo que verlo.",
+      "act": "No dejes el sendero para buscarlo. Respetar los árboles viejos y muertos es respetar su casa.",
+      "facts": "El pájaro carpintero más grande de Europa, negro con un píleo rojo."
+    },
+    {
+      "id": "treparriscos",
+      "name": "Treparriscos",
+      "scientific": "Tichodroma muraria",
+      "group": "Ave",
+      "wiki": "Wallcreeper",
+      "chance": "baja",
+      "where": "Paredes calizas, en alta montaña en verano y más abajo en invierno.",
+      "act": "Búscalo con prismáticos en las paredes; no lo molestes en zonas de escalada con nido.",
+      "facts": "Pequeño, gris, con alas rojas que abre como una mariposa."
+    },
+    {
+      "id": "vibora",
+      "name": "Víbora de Seoane",
+      "scientific": "Vipera seoanei",
+      "group": "Reptil",
+      "wiki": "Vipera_seoanei",
+      "chance": "baja",
+      "where": "Praderas, bordes de muros y pedreras soleadas.",
+      "act": "Mira dónde pones las manos al trepar o sentarte y no la toques. Si hay mordedura: calma, inmoviliza la zona y llama al 112. Nada de cortes, succiones ni torniquetes.",
+      "facts": "Víbora del norte peninsular; huye si se la deja tranquila."
+    },
+    {
+      "id": "quebrantahuesos",
+      "name": "Quebrantahuesos",
+      "scientific": "Gypaetus barbatus",
+      "group": "Ave",
+      "wiki": "Bearded_vulture",
+      "chance": "baja",
+      "where": "Grandes cortados de alta montaña.",
+      "act": "Si ves uno, mantén la distancia y apunta el lugar y la hora: la guardería del parque agradece los avistamientos.",
+      "facts": "Desapareció de los Picos y se está reintroduciendo; se alimenta sobre todo de huesos."
+    },
+    {
+      "id": "lobo",
+      "name": "Lobo ibérico",
+      "scientific": "Canis lupus signatus",
+      "group": "Mamífero",
+      "wiki": "Iberian_wolf",
+      "chance": "muy-baja",
+      "where": "Todo el parque; verás antes sus huellas o excrementos que al animal.",
+      "act": "Evita al lobo: no lo sigas ni le ofrezcas comida. Si se acerca, hazte grande, habla alto y retírate despacio sin darle la espalda. Lleva al perro atado.",
+      "facts": "Esquivo y activo sobre todo de noche; tiene un papel clave en el equilibrio del ecosistema."
+    },
+    {
+      "id": "oso",
+      "name": "Oso pardo cantábrico",
+      "scientific": "Ursus arctos",
+      "group": "Mamífero",
+      "wiki": "Cantabrian_brown_bear",
+      "chance": "muy-baja",
+      "where": "Presencia ocasional, sobre todo en los bosques de los extremos del parque.",
+      "act": "No te acerques nunca. Retírate despacio por donde viniste, hablando con calma; no corras ni te interpongas entre una osa y sus crías. Avisa a la guardería del parque.",
+      "facts": "Especie protegida que se recupera poco a poco en la Cordillera Cantábrica."
+    },
+    {
+      "id": "urogallo",
+      "name": "Urogallo cantábrico",
+      "scientific": "Tetrao urogallus cantabricus",
+      "group": "Ave",
+      "wiki": "Cantabrian_capercaillie",
+      "chance": "muy-baja",
+      "where": "Hayedos y robledales de montaña.",
+      "act": "No lo busques. En primavera no salgas de los caminos ni hagas ruido en los bosques: cualquier molestia en el celo le afecta.",
+      "facts": "Ligado a los hayedos y amenazado de extinción; quedan muy pocos ejemplares."
+    }
   ]
 }

@@ -1,16 +1,16 @@
 Copyright (c) 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados.
 All rights reserved.
 
-El nombre «Vereda», el diseño, el código fuente, los textos propios, los gráficos y la
-documentación de este repositorio son propiedad exclusiva de Antonio Leonardo Pérez Pereira.
+Los nombres «Nivel» y «Vereda» (nombre anterior), el diseño, el código fuente, los textos propios, los gráficos y la
+documentación de este repositorio, incluidos los conjuntos de datos de la carpeta data/ en su selección, estructura y textos propios, son propiedad exclusiva de Antonio Leonardo Pérez Pereira.
 
 Se permite consultar el código y usar la web publicada con fines personales e informativos.
 No se concede ninguna otra licencia: queda prohibido copiar, modificar, distribuir, publicar,
 sublicenciar, vender o crear obras derivadas, total o parcialmente, sin autorización previa y por
 escrito del titular.
 
-The name "Vereda", the design, source code, original texts, graphics and documentation in this
-repository are the exclusive property of Antonio Leonardo Pérez Pereira. You may read the code and
+The names "Nivel" and "Vereda" (former name), the design, source code, original texts, graphics and documentation in this
+repository, including the selection, structure and original texts of the datasets in data/, are the exclusive property of Antonio Leonardo Pérez Pereira. You may read the code and
 use the published website for personal, informational purposes. No other licence is granted:
 copying, modifying, distributing, publishing, sublicensing, selling or creating derivative works, in
 whole or in part, requires the prior written permission of the owner.
@@ -19,8 +19,12 @@ Datos de terceros / third-party data, which keep their own licences:
 - Red de Parques Nacionales, Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO):
   datos oficiales de los parques, resumidos y citados con enlace a la fuente.
 - Instituto Geográfico Nacional (IGN): mapa base y ortofoto PNOA, CC BY 4.0.
-- Open-Meteo: previsión meteorológica, CC BY 4.0.
-- OpenStreetMap: situación de lugares y refugios, ODbL.
+- Agencia Estatal de Meteorología (AEMET): datos de sus estaciones, citando a AEMET como autora.
+- Instituto Geográfico Nacional y CNIG: Mapa Topográfico Nacional y planos enlazados, CC BY 4.0.
+- Open-Meteo: previsión y registro meteorológico, CC BY 4.0.
+- OpenStreetMap: situación de lugares, refugios, centros de salud, bomberos y Guardia Civil, ODbL.
+- Wikimedia Commons: fotos de fauna, con la licencia y autoría de cada imagen.
+- Wikiloc y reservarefugios.com: solo enlaces a sus webs; sus contenidos son de sus titulares.
 - Terrain Tiles (AWS Open Data): modelo de relieve.
 - MapLibre GL JS: biblioteca de mapas, licencia BSD-3-Clause, cargada desde su CDN.
 

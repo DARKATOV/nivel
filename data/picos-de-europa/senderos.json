@@ -1,4 +1,5 @@
 {
+  "rights": "© 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados sobre la selección, la estructura y los textos propios de este conjunto de datos de Nivel. Los datos de terceros conservan su licencia y se citan en «source».",
   "park": "picos-de-europa",
   "source": "Red de Parques Nacionales (MITECO), fichas de itinerarios del Parque Nacional de los Picos de Europa",
   "sourceUrl": "https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/picos-europa/guia-visitante/itinerarios.html",
@@ -13,36 +14,422 @@
     "muy-alta": "Muy alta"
   },
   "trails": [
-    { "code": "PR-PNPE 1", "name": "Ruta de Frassinelli", "page": "ruta-frassinelli.html", "type": "PR", "level": "media", "difficulty": "Baja (solo ida). Media (ida y vuelta)", "length": "15,1 km solo ida; 30,2 km ida y vuelta", "ascent": "971 m (en ascenso o descenso según el sentido)", "duration": "3 h 45 min de ascenso + 3 h 15 min de descenso (7 h el recorrido completo)" },
-    { "code": "PR-PNPE 2", "name": "Lagos de Covadonga", "page": "ruta-lagos-covadonga.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "5 km (recorrido largo); 3 km (recorrido corto)", "ascent": "50 m de ascenso y descenso", "duration": "2,5 h (largo); 1 h (corto). Añade 1 h si visitas el Centro de Visitantes Pedro Pidal", "start": { "name": "Buferrera", "lat": 43.27352, "lon": -4.98082 } },
-    { "code": "PR-PNPE 3", "name": "Ruta del Cares", "page": "ruta-cares.html", "type": "PR", "level": "media", "difficulty": "Media. Trazado sencillo aunque ruta larga, sobre todo para senderistas poco preparados", "length": "21 km (Posada de Valdeón - Poncebos)", "ascent": "899 m de descenso y 160 m de ascenso", "duration": "5 h 30 min (Posada de Valdeón - Poncebos)", "start": { "name": "Posada de Valdeón", "lat": 43.15147, "lon": -4.91896 } },
-    { "code": "PR-PNPE 4", "name": "Vega de Ario", "page": "ruta-vega-ario.html", "type": "PR", "level": "media", "difficulty": "Media. Relativamente dura si se hace ida y vuelta en una jornada", "length": "7,6 km solo ida; 15,2 km ida y vuelta", "ascent": "610 m (ascenso y descenso del recorrido completo)", "duration": "3 h 30 min de ida desde Buferrera; 6 h 30 min ida y vuelta", "start": { "name": "Buferrera", "lat": 43.27352, "lon": -4.98082 } },
-    { "code": "PR-PNPE 5", "name": "Buferrera - Ordiales", "page": "ruta-buferrera-ordiales.html", "type": "PR", "level": "media", "difficulty": "Media. Relativamente dura si se hace ida y vuelta en una jornada", "length": "Desde Buferrera: 10,2 km ida; 20,4 km ida y vuelta. Desde Pandecarmen: 7,7 km ida; 15,4 km ida y vuelta", "ascent": "641 m de ascenso a la ida", "duration": "Desde Buferrera: 3 h 40 min ida; 6 h 30 min ida y vuelta", "start": { "name": "Buferrera", "lat": 43.27352, "lon": -4.98082 } },
-    { "code": "PR-PNPE 6", "name": "Vega de Orandi", "page": "ruta-vega-orandi.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "4,3 km (Moferos - Covadonga)", "ascent": "140 m de subida y 430 m de bajada", "duration": "2 h 35 min (Moferos - Covadonga)" },
-    { "code": "PR-PNPE 7", "name": "La Jocica - Beza", "page": "ruta-jocica-beza.html", "type": "PR", "level": "media", "difficulty": "Baja, media o alta según el tramo", "length": "13,5 km (tramo Collado de Angón - Carombo - Portilla)", "ascent": "573 m de subida y 64 m de descenso (tramo Collado de Angón - Carombo)", "duration": "3 h (Collado de Angón - Carombo); 5 h 15 min el tramo largo" },
-    { "code": "PR-PNPE 8", "name": "Demués - Los Lagos", "page": "ruta-demues-lagos.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "10,1 km (Demués - Los Lagos); 20,2 km ida y vuelta", "ascent": "698 m de subida (Demués - Los Lagos)", "duration": "3 h 20 min subiendo; 3 h bajando" },
-    { "code": "PR-PNPE 9", "name": "Soto - Vegabaño", "page": "ruta-soto-vegabano.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "9,8 km (circular)", "ascent": "391 m de subida y de bajada", "duration": "3 h 15 min", "start": { "name": "Soto de Sajambre", "lat": 43.16335, "lon": -5.03447 } },
-    { "code": "PR-PNPE 10", "name": "Pueblos de Sajambre", "page": "ruta-pueblos-sajambre.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "10,2 km (circular)", "ascent": "405 m de subida y de bajada", "duration": "3 h 30 min" },
-    { "code": "PR-PNPE 11", "name": "Panderruedas - Posada de Valdeón", "page": "ruta-panderruedas-posada-valdeon.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "13,5 km (lineal)", "ascent": "511 m de descenso", "duration": "4 h" },
-    { "code": "PR-PNPE 12", "name": "Vega de Llos", "page": "ruta-vega-llos.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "13,5 km (circuito completo)", "ascent": "511 m de descenso", "duration": "4 h", "check": "La ficha oficial repite las cifras del PR-PNPE 11; confírmalas antes de salir." },
-    { "code": "PR-PNPE 14", "name": "Montó (valle de Prada)", "page": "ruta-monto.html", "type": "PR", "level": "media", "difficulty": "Media", "length": "11,6 km ida y vuelta", "ascent": "610 m", "duration": "4 h 45 min ida y vuelta" },
-    { "code": "PR-PNPE 15", "name": "Senda del Mercadillo", "page": "senda-mercadillo.html", "type": "PR", "level": "media", "difficulty": "Media, ruta larga y con fuerte desnivel", "length": "13,2 km ida; 26,4 km ida y vuelta", "ascent": "831 m de ascenso y 692 m de descenso", "duration": "4 h 30 min solo ida; 9 h ida y vuelta" },
-    { "code": "PR-PNPE 16", "name": "Collado Jermoso", "page": "ruta-collado-jermoso.html", "type": "alta", "level": "alta", "difficulty": "Alta. Ruta de alta montaña", "length": "4,1 km solo ida", "ascent": "1.214 m de subida", "duration": "4 h solo ida" },
-    { "code": "PR-PNPE 17", "name": "Entorno de Tresviso", "page": "ruta-entorno-tresviso.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "3 km (circular)", "ascent": "160 m de bajada y subida", "duration": "1 h 30 min", "start": { "name": "Tresviso", "lat": 43.25583, "lon": -4.66833 } },
-    { "code": "PR-PNPE 18", "name": "Jou de los Cabrones", "page": "ruta-jou-cabrones.html", "type": "alta", "level": "muy-alta", "difficulty": "Muy alta. Gran desnivel y recorrido de enorme dureza", "length": "8,5 km solo ida; 17 km ida y vuelta", "ascent": "1.780 m de subida (solo ida)", "duration": "5 h 45 min (Poncebos - Jou de los Cabrones)", "start": { "name": "Poncebos", "lat": 43.26178, "lon": -4.8314 } },
-    { "code": "PR-PNPE 19", "name": "Canal de Camburero", "page": "ruta-canal-camburero.html", "type": "alta", "level": "muy-alta", "difficulty": "Muy alta. Gran desnivel y recorrido de enorme dureza", "length": "8,3 km (Poncebos - Vega de Urriellu); 16,6 km ida y vuelta", "ascent": "1.700 m de ascenso (Poncebos - Camburero)", "duration": "5 h 30 min (Poncebos - Camburero); 10 h 30 min ida y vuelta", "start": { "name": "Poncebos", "lat": 43.26178, "lon": -4.8314 } },
-    { "code": "PR-PNPE 20", "name": "Monte Camba (Tielve - Sotres)", "page": "ruta-monte-camba.html", "type": "PR", "level": "media", "difficulty": "Media", "length": "14,1 km (circuito Tielve - Sotres - Tielve)", "ascent": "530 m de subida y de bajada", "duration": "4 h 30 min (recorrido completo)" },
-    { "code": "PR-PNPE 21", "name": "Vega de Urriellu", "page": "ruta-vega-urriellu.html", "type": "PR", "level": "media", "difficulty": "Media (gran desnivel y recorrido largo)", "length": "12 km solo ida (Sotres - Urriellu)", "ascent": "1.070 m de subida (Sotres - Urriellu)", "duration": "4 h de subida; 8 h ida y vuelta", "start": { "name": "Sotres", "lat": 43.23308, "lon": -4.74922 } },
-    { "code": "PR-PNPE 22", "name": "Peña Oviedo (El Cable - Mogrovejo)", "page": "ruta-pena-oviedo.html", "type": "PR", "level": "baja", "difficulty": "Baja en sentido descendente; media en sentido ascendente", "length": "14,6 km (El Cable - Mogrovejo)", "ascent": "1.192 m de descenso (El Cable - Mogrovejo)", "duration": "4 h 15 min (El Cable - Mogrovejo)", "start": { "name": "El Cable (teleférico de Fuente Dé)", "lat": 43.155, "lon": -4.80306 } },
-    { "code": "PR-PNPE 23", "name": "Horcados Rojos", "page": "ruta-horcados-rojos.html", "type": "PR", "level": "media", "difficulty": "Media; toda la ruta va por terreno de alta montaña", "length": "11,4 km ida y vuelta", "ascent": "772 m de subida y de bajada", "duration": "4 h 25 min ida y vuelta", "start": { "name": "El Cable (teleférico de Fuente Dé)", "lat": 43.155, "lon": -4.80306 } },
-    { "code": "PR-PNPE 24", "name": "Puertos de Áliva", "page": "ruta-puertos-aliva.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "14,5 km (El Cable - Fuente Dé, en descenso)", "ascent": "974 m, todos en descenso", "duration": "4 h 15 min (El Cable - Fuente Dé)", "start": { "name": "El Cable (teleférico de Fuente Dé)", "lat": 43.155, "lon": -4.80306 } },
-    { "code": "PR-PNPE 25", "name": "Vega de Liordes", "page": "ruta-vega-liordes.html", "type": "PR", "level": "media-alta", "difficulty": "Media-alta. Ruta larga y de gran desnivel", "length": "11 km", "ascent": "970 m de subida y de bajada", "duration": "5 h 30 min" },
-    { "code": "PR-PNPE 26", "name": "Hayedo de las Ilces", "page": "ruta-hayedo-ilces.html", "type": "PR", "level": "media", "difficulty": "Media", "length": "10,4 km (circuito completo)", "ascent": "", "duration": "4 h 30 min" },
-    { "code": "PR-PNPE 27", "name": "Brez - Canal de Arredondas", "page": "ruta-brez-canal-arreondas.html", "type": "PR", "level": "baja", "difficulty": "Baja", "length": "5,4 km (circuito completo)", "ascent": "270 m de subida y bajada", "duration": "2 h", "start": { "name": "Brez", "lat": 43.16284, "lon": -4.69829 } },
-    { "code": "PR-PNPE 28", "name": "Macizo de Ándara", "page": "ruta-macizo-andara.html", "type": "PR", "level": "media", "difficulty": "Media. Ruta larga y con fuerte desnivel", "length": "25 km (circuito desde Bejes)", "ascent": "1.110 m de subida y bajada", "duration": "7 h 35 min (circuito completo)", "start": { "name": "Bejes", "lat": 43.2419, "lon": -4.646 } },
-    { "code": "PR-PNPE 29", "name": "Pasá de Picayo", "page": "ruta-pasa-picayo.html", "type": "alta", "level": "alta", "difficulty": "Alta. Tramos expuestos y peligrosos", "length": "6,7 km (San Esteban - Tresviso); 13,4 km ida y vuelta", "ascent": "", "duration": "3 h 20 min; 6 h 40 min ida y vuelta" },
-    { "code": "PR-PNPE 30", "name": "Urdón - Tresviso", "page": "urdon-tresviso.html", "type": "PR", "level": "media", "difficulty": "Media. Gran desnivel", "length": "5,8 km (Urdón - Tresviso); 11,6 km ida y vuelta", "ascent": "825 m de subida", "duration": "2 h 45 min (Urdón - Tresviso)" },
-    { "code": "GR-PNPE 201", "name": "Senda del Arcediano", "page": "senda-arcediano.html", "type": "GR", "level": "media", "difficulty": "Media. Recorrido muy largo para una sola jornada", "length": "11 km (Pontón - Soto de Sajambre); 27,5 km el recorrido completo", "ascent": "211 m de subida (Pontón - Soto de Sajambre)", "duration": "3 h 55 min (Pontón - Soto de Sajambre); 9 h 10 min el completo" },
-    { "code": "GR-PNPE 202", "name": "Ruta de la Reconquista", "page": "ruta-reconquista.html", "type": "GR", "level": "alta", "difficulty": "Alta. Ruta muy larga que hay que hacer por etapas", "length": "58,6 km (Covadonga - Cosgaya)", "ascent": "", "duration": "20 h 35 min la ruta completa", "start": { "name": "Covadonga", "lat": 43.30421, "lon": -5.06154 } }
+    {
+      "code": "PR-PNPE 1",
+      "name": "Ruta de Frassinelli",
+      "page": "ruta-frassinelli.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Baja (solo ida). Media (ida y vuelta)",
+      "length": "15,1 km solo ida; 30,2 km ida y vuelta",
+      "ascent": "971 m (en ascenso o descenso según el sentido)",
+      "duration": "3 h 45 min de ascenso + 3 h 15 min de descenso (7 h el recorrido completo)"
+    },
+    {
+      "code": "PR-PNPE 2",
+      "name": "Lagos de Covadonga",
+      "page": "ruta-lagos-covadonga.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "5 km (recorrido largo); 3 km (recorrido corto)",
+      "ascent": "50 m de ascenso y descenso",
+      "duration": "2,5 h (largo); 1 h (corto). Añade 1 h si visitas el Centro de Visitantes Pedro Pidal",
+      "start": {
+        "name": "Buferrera",
+        "lat": 43.27352,
+        "lon": -4.98082
+      }
+    },
+    {
+      "code": "PR-PNPE 3",
+      "name": "Ruta del Cares",
+      "page": "ruta-cares.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media. Trazado sencillo aunque ruta larga, sobre todo para senderistas poco preparados",
+      "length": "21 km (Posada de Valdeón - Poncebos)",
+      "ascent": "899 m de descenso y 160 m de ascenso",
+      "duration": "5 h 30 min (Posada de Valdeón - Poncebos)",
+      "start": {
+        "name": "Posada de Valdeón",
+        "lat": 43.15147,
+        "lon": -4.91896
+      }
+    },
+    {
+      "code": "PR-PNPE 4",
+      "name": "Vega de Ario",
+      "page": "ruta-vega-ario.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media. Relativamente dura si se hace ida y vuelta en una jornada",
+      "length": "7,6 km solo ida; 15,2 km ida y vuelta",
+      "ascent": "610 m (ascenso y descenso del recorrido completo)",
+      "duration": "3 h 30 min de ida desde Buferrera; 6 h 30 min ida y vuelta",
+      "start": {
+        "name": "Buferrera",
+        "lat": 43.27352,
+        "lon": -4.98082
+      }
+    },
+    {
+      "code": "PR-PNPE 5",
+      "name": "Buferrera - Ordiales",
+      "page": "ruta-buferrera-ordiales.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media. Relativamente dura si se hace ida y vuelta en una jornada",
+      "length": "Desde Buferrera: 10,2 km ida; 20,4 km ida y vuelta. Desde Pandecarmen: 7,7 km ida; 15,4 km ida y vuelta",
+      "ascent": "641 m de ascenso a la ida",
+      "duration": "Desde Buferrera: 3 h 40 min ida; 6 h 30 min ida y vuelta",
+      "start": {
+        "name": "Buferrera",
+        "lat": 43.27352,
+        "lon": -4.98082
+      }
+    },
+    {
+      "code": "PR-PNPE 6",
+      "name": "Vega de Orandi",
+      "page": "ruta-vega-orandi.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "4,3 km (Moferos - Covadonga)",
+      "ascent": "140 m de subida y 430 m de bajada",
+      "duration": "2 h 35 min (Moferos - Covadonga)"
+    },
+    {
+      "code": "PR-PNPE 7",
+      "name": "La Jocica - Beza",
+      "page": "ruta-jocica-beza.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Baja, media o alta según el tramo",
+      "length": "13,5 km (tramo Collado de Angón - Carombo - Portilla)",
+      "ascent": "573 m de subida y 64 m de descenso (tramo Collado de Angón - Carombo)",
+      "duration": "3 h (Collado de Angón - Carombo); 5 h 15 min el tramo largo"
+    },
+    {
+      "code": "PR-PNPE 8",
+      "name": "Demués - Los Lagos",
+      "page": "ruta-demues-lagos.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "10,1 km (Demués - Los Lagos); 20,2 km ida y vuelta",
+      "ascent": "698 m de subida (Demués - Los Lagos)",
+      "duration": "3 h 20 min subiendo; 3 h bajando"
+    },
+    {
+      "code": "PR-PNPE 9",
+      "name": "Soto - Vegabaño",
+      "page": "ruta-soto-vegabano.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "9,8 km (circular)",
+      "ascent": "391 m de subida y de bajada",
+      "duration": "3 h 15 min",
+      "start": {
+        "name": "Soto de Sajambre",
+        "lat": 43.16335,
+        "lon": -5.03447
+      }
+    },
+    {
+      "code": "PR-PNPE 10",
+      "name": "Pueblos de Sajambre",
+      "page": "ruta-pueblos-sajambre.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "10,2 km (circular)",
+      "ascent": "405 m de subida y de bajada",
+      "duration": "3 h 30 min"
+    },
+    {
+      "code": "PR-PNPE 11",
+      "name": "Panderruedas - Posada de Valdeón",
+      "page": "ruta-panderruedas-posada-valdeon.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "13,5 km (lineal)",
+      "ascent": "511 m de descenso",
+      "duration": "4 h"
+    },
+    {
+      "code": "PR-PNPE 12",
+      "name": "Vega de Llos",
+      "page": "ruta-vega-llos.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "13,5 km (circuito completo)",
+      "ascent": "511 m de descenso",
+      "duration": "4 h",
+      "check": "La ficha oficial repite las cifras del PR-PNPE 11; confírmalas antes de salir."
+    },
+    {
+      "code": "PR-PNPE 14",
+      "name": "Montó (valle de Prada)",
+      "page": "ruta-monto.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media",
+      "length": "11,6 km ida y vuelta",
+      "ascent": "610 m",
+      "duration": "4 h 45 min ida y vuelta"
+    },
+    {
+      "code": "PR-PNPE 15",
+      "name": "Senda del Mercadillo",
+      "page": "senda-mercadillo.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media, ruta larga y con fuerte desnivel",
+      "length": "13,2 km ida; 26,4 km ida y vuelta",
+      "ascent": "831 m de ascenso y 692 m de descenso",
+      "duration": "4 h 30 min solo ida; 9 h ida y vuelta"
+    },
+    {
+      "code": "PR-PNPE 16",
+      "name": "Collado Jermoso",
+      "page": "ruta-collado-jermoso.html",
+      "type": "alta",
+      "level": "alta",
+      "difficulty": "Alta. Ruta de alta montaña",
+      "length": "4,1 km solo ida",
+      "ascent": "1.214 m de subida",
+      "duration": "4 h solo ida"
+    },
+    {
+      "code": "PR-PNPE 17",
+      "name": "Entorno de Tresviso",
+      "page": "ruta-entorno-tresviso.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "3 km (circular)",
+      "ascent": "160 m de bajada y subida",
+      "duration": "1 h 30 min",
+      "start": {
+        "name": "Tresviso",
+        "lat": 43.25583,
+        "lon": -4.66833
+      }
+    },
+    {
+      "code": "PR-PNPE 18",
+      "name": "Jou de los Cabrones",
+      "page": "ruta-jou-cabrones.html",
+      "type": "alta",
+      "level": "muy-alta",
+      "difficulty": "Muy alta. Gran desnivel y recorrido de enorme dureza",
+      "length": "8,5 km solo ida; 17 km ida y vuelta",
+      "ascent": "1.780 m de subida (solo ida)",
+      "duration": "5 h 45 min (Poncebos - Jou de los Cabrones)",
+      "start": {
+        "name": "Poncebos",
+        "lat": 43.26178,
+        "lon": -4.8314
+      }
+    },
+    {
+      "code": "PR-PNPE 19",
+      "name": "Canal de Camburero",
+      "page": "ruta-canal-camburero.html",
+      "type": "alta",
+      "level": "muy-alta",
+      "difficulty": "Muy alta. Gran desnivel y recorrido de enorme dureza",
+      "length": "8,3 km (Poncebos - Vega de Urriellu); 16,6 km ida y vuelta",
+      "ascent": "1.700 m de ascenso (Poncebos - Camburero)",
+      "duration": "5 h 30 min (Poncebos - Camburero); 10 h 30 min ida y vuelta",
+      "start": {
+        "name": "Poncebos",
+        "lat": 43.26178,
+        "lon": -4.8314
+      }
+    },
+    {
+      "code": "PR-PNPE 20",
+      "name": "Monte Camba (Tielve - Sotres)",
+      "page": "ruta-monte-camba.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media",
+      "length": "14,1 km (circuito Tielve - Sotres - Tielve)",
+      "ascent": "530 m de subida y de bajada",
+      "duration": "4 h 30 min (recorrido completo)"
+    },
+    {
+      "code": "PR-PNPE 21",
+      "name": "Vega de Urriellu",
+      "page": "ruta-vega-urriellu.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media (gran desnivel y recorrido largo)",
+      "length": "12 km solo ida (Sotres - Urriellu)",
+      "ascent": "1.070 m de subida (Sotres - Urriellu)",
+      "duration": "4 h de subida; 8 h ida y vuelta",
+      "start": {
+        "name": "Sotres",
+        "lat": 43.23308,
+        "lon": -4.74922
+      }
+    },
+    {
+      "code": "PR-PNPE 22",
+      "name": "Peña Oviedo (El Cable - Mogrovejo)",
+      "page": "ruta-pena-oviedo.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja en sentido descendente; media en sentido ascendente",
+      "length": "14,6 km (El Cable - Mogrovejo)",
+      "ascent": "1.192 m de descenso (El Cable - Mogrovejo)",
+      "duration": "4 h 15 min (El Cable - Mogrovejo)",
+      "start": {
+        "name": "El Cable (teleférico de Fuente Dé)",
+        "lat": 43.155,
+        "lon": -4.80306
+      }
+    },
+    {
+      "code": "PR-PNPE 23",
+      "name": "Horcados Rojos",
+      "page": "ruta-horcados-rojos.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media; toda la ruta va por terreno de alta montaña",
+      "length": "11,4 km ida y vuelta",
+      "ascent": "772 m de subida y de bajada",
+      "duration": "4 h 25 min ida y vuelta",
+      "start": {
+        "name": "El Cable (teleférico de Fuente Dé)",
+        "lat": 43.155,
+        "lon": -4.80306
+      }
+    },
+    {
+      "code": "PR-PNPE 24",
+      "name": "Puertos de Áliva",
+      "page": "ruta-puertos-aliva.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "14,5 km (El Cable - Fuente Dé, en descenso)",
+      "ascent": "974 m, todos en descenso",
+      "duration": "4 h 15 min (El Cable - Fuente Dé)",
+      "start": {
+        "name": "El Cable (teleférico de Fuente Dé)",
+        "lat": 43.155,
+        "lon": -4.80306
+      }
+    },
+    {
+      "code": "PR-PNPE 25",
+      "name": "Vega de Liordes",
+      "page": "ruta-vega-liordes.html",
+      "type": "PR",
+      "level": "media-alta",
+      "difficulty": "Media-alta. Ruta larga y de gran desnivel",
+      "length": "11 km",
+      "ascent": "970 m de subida y de bajada",
+      "duration": "5 h 30 min"
+    },
+    {
+      "code": "PR-PNPE 26",
+      "name": "Hayedo de las Ilces",
+      "page": "ruta-hayedo-ilces.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media",
+      "length": "10,4 km (circuito completo)",
+      "ascent": "",
+      "duration": "4 h 30 min"
+    },
+    {
+      "code": "PR-PNPE 27",
+      "name": "Brez - Canal de Arredondas",
+      "page": "ruta-brez-canal-arreondas.html",
+      "type": "PR",
+      "level": "baja",
+      "difficulty": "Baja",
+      "length": "5,4 km (circuito completo)",
+      "ascent": "270 m de subida y bajada",
+      "duration": "2 h",
+      "start": {
+        "name": "Brez",
+        "lat": 43.16284,
+        "lon": -4.69829
+      }
+    },
+    {
+      "code": "PR-PNPE 28",
+      "name": "Macizo de Ándara",
+      "page": "ruta-macizo-andara.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media. Ruta larga y con fuerte desnivel",
+      "length": "25 km (circuito desde Bejes)",
+      "ascent": "1.110 m de subida y bajada",
+      "duration": "7 h 35 min (circuito completo)",
+      "start": {
+        "name": "Bejes",
+        "lat": 43.2419,
+        "lon": -4.646
+      }
+    },
+    {
+      "code": "PR-PNPE 29",
+      "name": "Pasá de Picayo",
+      "page": "ruta-pasa-picayo.html",
+      "type": "alta",
+      "level": "alta",
+      "difficulty": "Alta. Tramos expuestos y peligrosos",
+      "length": "6,7 km (San Esteban - Tresviso); 13,4 km ida y vuelta",
+      "ascent": "",
+      "duration": "3 h 20 min; 6 h 40 min ida y vuelta"
+    },
+    {
+      "code": "PR-PNPE 30",
+      "name": "Urdón - Tresviso",
+      "page": "urdon-tresviso.html",
+      "type": "PR",
+      "level": "media",
+      "difficulty": "Media. Gran desnivel",
+      "length": "5,8 km (Urdón - Tresviso); 11,6 km ida y vuelta",
+      "ascent": "825 m de subida",
+      "duration": "2 h 45 min (Urdón - Tresviso)"
+    },
+    {
+      "code": "GR-PNPE 201",
+      "name": "Senda del Arcediano",
+      "page": "senda-arcediano.html",
+      "type": "GR",
+      "level": "media",
+      "difficulty": "Media. Recorrido muy largo para una sola jornada",
+      "length": "11 km (Pontón - Soto de Sajambre); 27,5 km el recorrido completo",
+      "ascent": "211 m de subida (Pontón - Soto de Sajambre)",
+      "duration": "3 h 55 min (Pontón - Soto de Sajambre); 9 h 10 min el completo"
+    },
+    {
+      "code": "GR-PNPE 202",
+      "name": "Ruta de la Reconquista",
+      "page": "ruta-reconquista.html",
+      "type": "GR",
+      "level": "alta",
+      "difficulty": "Alta. Ruta muy larga que hay que hacer por etapas",
+      "length": "58,6 km (Covadonga - Cosgaya)",
+      "ascent": "",
+      "duration": "20 h 35 min la ruta completa",
+      "start": {
+        "name": "Covadonga",
+        "lat": 43.30421,
+        "lon": -5.06154
+      }
+    }
   ]
 }

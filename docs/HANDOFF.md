@@ -48,3 +48,7 @@ Todo lo nuevo está en `data/picos-de-europa/*.json`, versionado en el repo y va
 1. `npm test`
 2. `npm start` y abrir http://localhost:8080/#/parque/picos-de-europa
 3. Probar: capas del mapa, «Registro de 2 semanas», filtros de senderos, carruseles, «Guardar el parque» y, después, modo avión.
+
+---
+
+© 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados. Documento interno del proyecto Nivel.

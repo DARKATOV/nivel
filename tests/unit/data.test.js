@@ -1,3 +1,4 @@
+// © 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { PARKS, byId, formatHa } from '../../src/data/parks.js';

@@ -1,4 +1,5 @@
 // Minimal static server for local development: `npm start` then open http://localhost:8080
+// © 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados.
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
