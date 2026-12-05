@@ -158,3 +158,41 @@ export function dayName(isoDate) {
   const [y, m, d] = isoDate.split('-').map(Number);
   return `el ${DAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}`;
 }
+
+// ---------- Station record: last 7 days and next 7 days ----------
+
+export const HISTORY_DAILY = ['temperature_2m_max', 'temperature_2m_min', 'precipitation_sum', 'wind_gusts_10m_max', 'relative_humidity_2m_max', 'relative_humidity_2m_min', 'weather_code'];
+
+/**
+ * One request per station: the 7 past days and today plus 6 more (Open-Meteo `past_days` + `forecast_days`).
+ * Kept to two weeks on purpose, so the free service is not overused.
+ */
+export function historyUrl({ lat, lon, elevation }) {
+  const q = new URLSearchParams({
+    latitude: lat.toFixed(4), longitude: lon.toFixed(4),
+    daily: HISTORY_DAILY.join(','), timezone: 'Europe/Madrid',
+    past_days: '7', forecast_days: '7', wind_speed_unit: 'kmh',
+  });
+  if (Number.isFinite(elevation)) q.set('elevation', String(Math.round(elevation)));
+  return `https://api.open-meteo.com/v1/forecast?${q}`;
+}
+
+/** Daily rows from a history response; `today` (YYYY-MM-DD) splits past from forecast. */
+export function summarizeHistory(data, today) {
+  const d = data.daily;
+  return d.time.map((date, i) => ({
+    date,
+    past: date < today,
+    today: date === today,
+    tMax: d.temperature_2m_max[i],
+    tMin: d.temperature_2m_min[i],
+    rain: d.precipitation_sum[i],
+    gust: d.wind_gusts_10m_max[i],
+    rhMax: d.relative_humidity_2m_max?.[i],
+    rhMin: d.relative_humidity_2m_min?.[i],
+    label: describe(d.weather_code?.[i])[0],
+  }));
+}
+
+/** Local date in Madrid as YYYY-MM-DD. */
+export const madridToday = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid' }).format(now);

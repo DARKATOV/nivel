@@ -1,8 +1,8 @@
 {
-  "name": "vereda",
-  "version": "0.1.0",
+  "name": "nivel",
+  "version": "0.2.0",
   "private": true,
-  "description": "Vereda: guía gratuita de los parques nacionales de España con mapa 3D, tiempo de montaña, historia y refugios",
+  "description": "Nivel, by Xato: guía gratuita de los parques nacionales de España con datos oficiales, mapa 3D, estaciones de AEMET, senderos, refugios, fauna, red segura y uso sin conexión",
   "type": "module",
   "scripts": {
     "start": "node tools/serve.js",

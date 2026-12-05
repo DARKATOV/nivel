@@ -1,0 +1,14 @@
+{
+  "name": "Nivel · Parques nacionales de España",
+  "short_name": "Nivel",
+  "description": "Guía gratuita de los parques nacionales de España con datos oficiales. Nivel, by Xato.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1ea",
+  "theme_color": "#3e5a3a",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
