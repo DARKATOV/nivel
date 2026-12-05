@@ -1,0 +1,23 @@
+{
+  "park": "picos-de-europa",
+  "source": "AEMET, Agencia Estatal de Meteorología (red de estaciones automáticas)",
+  "sourceUrl": "https://www.aemet.es/es/eltiempo/observacion/ultimosdatos",
+  "consulted": "2026-12-05",
+  "note": "Indicativo, altitud, coordenadas y municipio tal como los publica AEMET en la ficha de cada estación. Las observaciones oficiales (últimas 24 h y últimos 7 días) se consultan en AEMET.",
+  "stations": [
+    { "id": "1178I", "name": "Vega de Urriellu", "inPark": true, "region": "ast", "municipality": "Cabrales (Asturias)", "elevation": 1970, "lat": 43.2025, "lon": -4.82111 },
+    { "id": "1178M", "name": "Vega de Ario", "inPark": true, "region": "ast", "municipality": "Cangas de Onís (Asturias)", "elevation": 1651, "lat": 43.24389, "lon": -4.92167 },
+    { "id": "1178R", "name": "Sotres", "inPark": true, "region": "ast", "municipality": "Cabrales (Asturias)", "elevation": 1236, "lat": 43.2375, "lon": -4.73667 },
+    { "id": "1179B", "name": "Cabrales", "inPark": false, "region": "ast", "municipality": "Cabrales (Asturias)", "elevation": 458, "lat": 43.31111, "lon": -4.85278 },
+    { "id": "1186P", "name": "Amieva, Panizales", "inPark": false, "region": "ast", "municipality": "Amieva (Asturias)", "elevation": 370, "lat": 43.26667, "lon": -5.11917 },
+    { "id": "1167G", "name": "Mirador del Cable", "inPark": true, "region": "can", "municipality": "Camaleño (Cantabria)", "elevation": 1910, "lat": 43.155, "lon": -4.80306 },
+    { "id": "1167J", "name": "Coriscao", "inPark": true, "region": "can", "municipality": "Camaleño (Cantabria)", "elevation": 1722, "lat": 43.08917, "lon": -4.77389 },
+    { "id": "1167B", "name": "Camaleño, Fuente Dé", "inPark": false, "region": "can", "municipality": "Camaleño (Cantabria)", "elevation": 1100, "lat": 43.14389, "lon": -4.81278 },
+    { "id": "1176A", "name": "Tresviso", "inPark": false, "region": "can", "municipality": "Tresviso (Cantabria)", "elevation": 940, "lat": 43.25583, "lon": -4.66833 },
+    { "id": "1174I", "name": "Cillorigo de Liébana, Tama", "inPark": false, "region": "can", "municipality": "Cillorigo de Liébana (Cantabria)", "elevation": 250, "lat": 43.18278, "lon": -4.60167 },
+    { "id": "1178E", "name": "Cordiñanes de Valdeón", "inPark": true, "region": "cle", "municipality": "Posada de Valdeón (León)", "elevation": 678, "lat": 43.17611, "lon": -4.90194 },
+    { "id": "1191D", "name": "Pico Cotorra", "inPark": true, "region": "cle", "municipality": "Oseja de Sajambre (León)", "elevation": 1505, "lat": 43.1775, "lon": -5.00167 },
+    { "id": "1178Y", "name": "Posada de Valdeón, Soto", "inPark": false, "region": "cle", "municipality": "Posada de Valdeón (León)", "elevation": 953, "lat": 43.14528, "lon": -4.93167 },
+    { "id": "2624C", "name": "Riaño", "inPark": false, "region": "cle", "municipality": "Riaño (León)", "elevation": 1090, "lat": 42.95833, "lon": -5.0075 }
+  ]
+}

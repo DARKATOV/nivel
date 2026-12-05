@@ -1,6 +1,6 @@
 // National parks of Spain. Facts come from the official pages of the Red de Parques Nacionales
 // (Ministerio para la Transición Ecológica y el Reto Demográfico, MITECO), consulted on 2026-12-04;
-// texts are summaries written for Vereda. Coordinates of places come from OpenStreetMap (ODbL).
+// texts are summaries written for Nivel. Coordinates of places come from OpenStreetMap (ODbL).
 // © 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados.
 
 export const CONSULTED = '4 de diciembre de 2026';
@@ -75,15 +75,15 @@ export const PARKS = [
       { name: 'Fuente Dé', kind: 'pueblo', lat: 43.14366, lon: -4.81151, note: 'Acceso cántabro al Macizo Central, con teleférico.' },
     ],
     refuges: [
-      { name: 'Refugio Julián Delgado Úbeda (Vega de Urriellu)', massif: 'Central', elevation: 1953, beds: 90, open: 'Todo el año', services: 'Emisora de emergencia y comidas', phone: '985 92 52 00', email: 'info@picuurriellu.com', lat: 43.20272, lon: -4.82128 },
-      { name: 'Refugio Diego Mella (Collado Jermoso)', massif: 'Central', elevation: 2050, beds: 40, open: 'Guarda de mayo a octubre', services: 'Emisora de emergencia', phone: '636 998 727', email: 'refugio@colladojermoso.com', lat: 43.17295, lon: -4.86918 },
-      { name: 'Refugio José Ramón Lueje (Jou de los Cabrones)', massif: 'Central', elevation: 2034, beds: 24, open: 'De mayo a octubre', services: 'Emisora de emergencia', phone: '650 780 381', lat: 43.21490, lon: -4.85711, approx: true },
-      { name: 'Refugio de La Terenosa (collado de Pandébano)', massif: 'Central', elevation: 1315, beds: 30, open: 'De mayo a octubre', services: 'Sin emisora ni comidas', phone: '985 25 23 62 (Federación de Montaña)', lat: 43.22712, lon: -4.79273 },
+      { name: 'Refugio Julián Delgado Úbeda (Vega de Urriellu)', massif: 'Central', elevation: 1953, beds: 90, open: 'Todo el año', services: 'Emisora de emergencia y comidas', booking: 'https://www.reservarefugios.com/es/refugios/vega-de-urriellu', phone: '985 92 52 00', email: 'info@picuurriellu.com', lat: 43.20272, lon: -4.82128 },
+      { name: 'Refugio Diego Mella (Collado Jermoso)', massif: 'Central', elevation: 2050, beds: 40, open: 'Guarda de mayo a octubre', services: 'Emisora de emergencia', booking: 'https://www.reservarefugios.com/es/refugios/collado-jermoso', phone: '636 998 727', email: 'refugio@colladojermoso.com', lat: 43.17295, lon: -4.86918 },
+      { name: 'Refugio José Ramón Lueje (Jou de los Cabrones)', massif: 'Central', elevation: 2034, beds: 24, open: 'De mayo a octubre', services: 'Emisora de emergencia', booking: 'https://www.reservarefugios.com/es/refugios/jou-de-los-cabrones', phone: '650 780 381', lat: 43.21490, lon: -4.85711, approx: true },
+      { name: 'Refugio de La Terenosa (collado de Pandébano)', massif: 'Central', elevation: 1315, beds: 30, open: 'De mayo a octubre', services: 'Sin emisora ni comidas', booking: 'https://www.reservarefugios.com/es/refugios/terenosa', phone: '985 25 23 62 (Federación de Montaña)', lat: 43.22712, lon: -4.79273 },
       { name: 'Hotel de Áliva', massif: 'Central', elevation: 1666, beds: 70, open: 'De mayo a septiembre', services: 'Plazas en habitaciones', phone: '942 730 999 (verano) · 942 736 610 (resto del año)', lat: 43.16772, lon: -4.78683 },
-      { name: 'Refugio Marqués de Villaviana (Vega de Ario)', massif: 'Occidental', elevation: 1630, beds: 44, open: 'Guarda de mayo a octubre', services: 'Emisora de emergencia y comidas', phone: '650 900 760', lat: 43.24294, lon: -4.92308 },
-      { name: 'Refugio de Vegarredonda', massif: 'Occidental', elevation: 1410, beds: 68, open: 'Guarda todo el año', services: 'Emisora de emergencia y comidas', phone: '985 92 29 52', lat: 43.23439, lon: -4.99290 },
-      { name: 'Refugio de Vegabaño (Sajambre)', massif: 'Occidental', elevation: 1300, beds: 35, open: 'Cerrado de mediados de enero a marzo', services: '', phone: '699 633 244', email: 'refugiopicos@gmail.com', lat: 43.16607, lon: -5.00496 },
-      { name: 'Casetón de Ándara', massif: 'Oriental', elevation: 1725, beds: null, open: 'Consultar', services: '', phone: '671 40 42 77 · 985 846 487', email: 'tenebreu@hotmail.es', lat: 43.21399, lon: -4.71211 },
+      { name: 'Refugio Marqués de Villaviana (Vega de Ario)', massif: 'Occidental', elevation: 1630, beds: 44, open: 'Guarda de mayo a octubre', services: 'Emisora de emergencia y comidas', booking: 'https://www.reservarefugios.com/es/refugios/vega-de-ario', phone: '650 900 760', lat: 43.24294, lon: -4.92308 },
+      { name: 'Refugio de Vegarredonda', massif: 'Occidental', elevation: 1410, beds: 68, open: 'Guarda todo el año', services: 'Emisora de emergencia y comidas', booking: 'https://www.reservarefugios.com/es/refugios/vegarredonda', phone: '985 92 29 52', lat: 43.23439, lon: -4.99290 },
+      { name: 'Refugio de Vegabaño (Sajambre)', massif: 'Occidental', elevation: 1300, beds: 35, open: 'Cerrado de mediados de enero a marzo', services: '', booking: 'https://www.reservarefugios.com/es/refugios/vegabano', phone: '699 633 244', email: 'refugiopicos@gmail.com', lat: 43.16607, lon: -5.00496 },
+      { name: 'Casetón de Ándara', massif: 'Oriental', elevation: 1725, beds: null, open: 'Consultar', services: '', booking: 'https://www.reservarefugios.com/es/refugios/caseton-de-andara', phone: '671 40 42 77 · 985 846 487', email: 'tenebreu@hotmail.es', lat: 43.21399, lon: -4.71211 },
     ],
     practical: [
       ['Reserva de refugios', 'Hay que reservar plaza antes de ir, llamando a cada refugio.'],

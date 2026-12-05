@@ -1,0 +1,17 @@
+{
+  "park": "picos-de-europa",
+  "source": "Wikiloc (rutas publicadas por su comunidad)",
+  "consulted": "2026-12-05",
+  "note": "Selección de rutas de Wikiloc que aparecen en el mapa de la zona del parque. Las cifras son las del autor de cada ruta en Wikiloc; la valoración y el número de recorridos se ven en Wikiloc, que no ofrece una API pública. Revisa siempre el estado del camino.",
+  "routes": [
+    { "id": 238461028, "name": "Ruta del Cares: Caín de Valdeón (León) a Poncebos (Asturias)", "path": "p-n-picos-de-europa-ruta-del-cares-cain-de-valdeon-leon-a-poncebos-asturias-238461028", "km": 22.13, "ascent": 1020, "difficulty": "Moderado", "official": "PR-PNPE 3" },
+    { "id": 292781725, "name": "Lagos de Covadonga por el hayedo, las minas de Buferrera, Enol y Ercina", "path": "lagos-de-covadonga-pasando-por-hayedo-minas-de-buferrera-lago-enol-lago-ercina-des-de-aparcamiento-292781725", "km": 7.64, "ascent": 166, "difficulty": "Moderado", "official": "PR-PNPE 2" },
+    { "id": 29603244, "name": "Fuente Dé - Puertos de Áliva", "path": "fuente-de-puertos-de-aliva-picos-de-europa-29603244", "km": 13.77, "ascent": 226, "difficulty": "Fácil", "official": "PR-PNPE 24" },
+    { "id": 292166149, "name": "Refugio de Urriellu desde Pandébano", "path": "refugio-urriellu-desde-pandebano-sotres-cantabria-292166149", "km": 14.73, "ascent": 976, "difficulty": "Moderado" },
+    { "id": 11735585, "name": "Sotres - Refugio de Urriellu", "path": "sotres-939-cabrales-refugio-del-urriellu-1-955-urrieles-parque-nacional-de-los-picos-de-europa-11735585", "km": 20.73, "ascent": 1166, "difficulty": "Difícil", "official": "PR-PNPE 21" },
+    { "id": 292231096, "name": "Lagos de Covadonga - Refugio de Vega de Ario", "path": "lagos-de-covadonga-refugio-vega-ario-292231096", "km": 17.48, "ascent": 727, "difficulty": "Difícil", "official": "PR-PNPE 4" },
+    { "id": 294678950, "name": "Fuente Dé - Refugio de Collado Jermoso (ida y vuelta)", "path": "ruta-fuente-de-refugio-collado-jermoso-ida-y-vuelta-294678950", "km": 17.84, "ascent": 1396, "difficulty": "Difícil" },
+    { "id": 194515827, "name": "Peña Oviedo desde Mogrovejo", "path": "pena-oviedo-1-310-m-desde-mogrovejo-pr-pnpe-22-valle-de-camaleno-194515827", "km": 11.03, "ascent": 699, "difficulty": "Moderado", "official": "PR-PNPE 22" },
+    { "id": 243855863, "name": "Brez - Prao Mayor - Canal de las Arredondas", "path": "brez-prao-mayor-canal-de-las-arredondas-243855863", "km": 5.64, "ascent": 227, "difficulty": "Fácil", "official": "PR-PNPE 27" }
+  ]
+}

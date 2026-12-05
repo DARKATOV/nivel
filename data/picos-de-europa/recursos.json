@@ -1,0 +1,39 @@
+{
+  "park": "picos-de-europa",
+  "consulted": "2026-12-05",
+  "maps": [
+    { "title": "Mapa oficial del parque", "by": "Red de Parques Nacionales (MITECO)", "format": "PDF", "offline": true, "url": "https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/picos-europa/guia-visitante/Picos%20de%20Europa.pdf", "text": "Límites, accesos, refugios e itinerarios del parque en un solo plano." },
+    { "title": "Folleto del parque", "by": "Red de Parques Nacionales (MITECO)", "format": "PDF", "offline": true, "url": "https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/folleto-picos_tcm30-70326.pdf", "text": "Plano general y normas de visita." },
+    { "title": "Los refugios del parque", "by": "Red de Parques Nacionales (MITECO)", "format": "PDF", "offline": true, "url": "https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/pic_servicios_tcm30-70777.pdf", "text": "Refugios, plazas, teléfonos, oficinas de turismo y transporte." },
+    { "title": "Guía de visita del Parque Nacional", "by": "Organismo Autónomo Parques Nacionales", "format": "PDF", "offline": true, "url": "https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/guia-picos_tcm30-70857.pdf", "text": "La guía oficial completa: geología, flora, fauna, historia e itinerarios." },
+    { "title": "Folleto de rutas guiadas", "by": "Red de Parques Nacionales (MITECO)", "format": "PDF", "offline": true, "url": "https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/folletorutasguiadas2022_tcm30-422429.pdf", "text": "Rutas gratuitas con guías del parque en verano." },
+    { "title": "Límites del parque para GPS y SIG", "by": "Red de Parques Nacionales (MITECO)", "format": "KMZ · SHP", "offline": true, "url": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/sig/sig-descargas.html", "text": "Capas oficiales para Google Earth, OruxMaps o QGIS." },
+    { "title": "Parques Nacionales interactivos (2D y 3D)", "by": "Centro Nacional de Información Geográfica (IGN-CNIG)", "format": "Visor web y app", "offline": false, "url": "https://parquesnacionales.cnig.es/visualizador/picos_3D/", "text": "Visor oficial con la cartografía del IGN. Su app gratuita permite descargar el parque para usarlo sin cobertura." },
+    { "title": "Mapa Topográfico Nacional 1:25.000 (MTN25)", "by": "Centro de Descargas del CNIG", "format": "PDF · GeoTIFF", "offline": true, "url": "https://centrodedescargas.cnig.es/CentroDescargas/", "text": "Hojas topográficas oficiales, gratuitas, para imprimir o cargar en el GPS." },
+    { "title": "Boletín de peligro de aludes", "by": "AEMET", "format": "Web", "offline": false, "url": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes", "text": "Imprescindible en invierno y primavera." }
+  ],
+  "tourism": {
+    "park": [
+      { "name": "Central de reservas de la Red de Parques Nacionales", "url": "https://www.reservasparquesnacionales.es/", "text": "Rutas guiadas gratuitas del parque (de julio a septiembre) y otras actividades." },
+      { "name": "Regulación de acceso a los Lagos de Covadonga", "url": "https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/picos-europa/regulacion-accesos-2023.html", "text": "En temporada alta se sube en autobús; consulta fechas antes de ir." }
+    ],
+    "regions": [
+      { "name": "Turismo Asturias", "region": "Principado de Asturias", "url": "https://www.turismoasturias.es/", "phone": "902 30 02 02" },
+      { "name": "Turismo de Cantabria", "region": "Cantabria", "url": "https://www.cantabria.info/", "phone": "901 11 11 12" },
+      { "name": "Turismo de Castilla y León", "region": "Castilla y León", "url": "https://www.turismocastillayleon.com/", "phone": "987 29 21 93 (Diputación de León)" }
+    ],
+    "towns": [
+      { "name": "Cangas de Onís", "region": "Asturias", "url": "https://www.cangasdeonis.com/" },
+      { "name": "Onís", "region": "Asturias", "phone": "985 84 80 05" },
+      { "name": "Cabrales", "region": "Asturias", "url": "https://www.turismoasturias.es/descubre/donde-ir/municipios/cabrales", "phone": "985 84 64 84" },
+      { "name": "Amieva", "region": "Asturias", "url": "https://www.turismoasturias.es/es/descubre/donde-ir/municipios/amieva", "phone": "985 94 46 76" },
+      { "name": "Peñamellera Alta", "region": "Asturias", "url": "https://www.turismoasturias.es/descubre/donde-ir/municipios/penamellera-alta", "phone": "985 41 57 75" },
+      { "name": "Peñamellera Baja", "region": "Asturias", "url": "http://www.aytopanespbaja.com/", "phone": "985 41 42 95" },
+      { "name": "Potes (Liébana)", "region": "Cantabria", "phone": "942 73 07 87" },
+      { "name": "Camaleño", "region": "Cantabria", "phone": "942 73 30 20" },
+      { "name": "Posada de Valdeón", "region": "León", "url": "https://valdeon.org/", "phone": "987 740 504" },
+      { "name": "Oseja de Sajambre", "region": "León", "url": "http://www.aytoosejadesajambre.es/", "phone": "987 740 304" },
+      { "name": "Riaño", "region": "León", "phone": "987 74 06 13 (en verano)" }
+    ]
+  }
+}

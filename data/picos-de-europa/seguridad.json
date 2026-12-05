@@ -1,0 +1,48 @@
+{
+  "park": "picos-de-europa",
+  "source": "Oficinas del parque: Red de Parques Nacionales (MITECO). Situación de centros de salud, bomberos y Guardia Civil: OpenStreetMap (ODbL). Grupos de rescate: Guardia Civil y Delegación del Gobierno.",
+  "consulted": "2026-12-05",
+  "note": "Red de apoyo para preparar la salida. En una emergencia no vayas a buscar ayuda: llama al 112, que coordina a todos los servicios de rescate de Asturias, Cantabria y León.",
+  "emergency": [
+    { "label": "Emergencias", "phone": "112", "text": "Rescate en montaña, sanitarios y bomberos de las tres comunidades. Da tu posición (las coordenadas de tu móvil) y el número de personas." },
+    { "label": "Guardia Civil", "phone": "062", "text": "Sus Grupos de Rescate e Intervención en Montaña (GREIM) de Cangas de Onís, Potes y Sabero cubren los tres macizos." },
+    { "label": "AlertCops", "url": "https://alertcops.ses.mir.es/", "text": "App gratuita del Ministerio del Interior para avisar a Guardia Civil y Policía y compartir tu ubicación." }
+  ],
+  "categories": {
+    "parque": "Oficinas y guardería del parque",
+    "salud": "Centros de salud y hospitales",
+    "bomberos": "Bomberos",
+    "guardia": "Guardia Civil"
+  },
+  "places": [
+    { "kind": "parque", "name": "Casa Dago, oficina del parque", "town": "Cangas de Onís", "lat": 43.34963, "lon": -5.1291, "phone": "985 848 614", "email": "gpicos@pnpeu.es", "note": "Oficina administrativa y de información. Laborables de 8:00 a 15:00." },
+    { "kind": "parque", "name": "Centro de Visitantes Pedro Pidal", "town": "Buferrera, Lagos de Covadonga", "lat": 43.27685, "lon": -4.98309, "phone": "985 848 614", "note": "Información en los Lagos; horario de temporada." },
+    { "kind": "parque", "name": "Centro de Visitantes Sotama", "town": "Tama, Cillorigo de Liébana", "lat": 43.18204, "lon": -4.60214, "phone": "942 730 555", "email": "pnpicoseuropa@cantabria.es", "note": "Guías del parque en Cantabria: 942 738 109." },
+    { "kind": "parque", "name": "Oficina del parque en Posada de Valdeón", "town": "Posada de Valdeón", "lat": 43.15147, "lon": -4.91896, "approx": true, "phone": "987 740 549", "email": "gvaldeon@pnpeu.es", "note": "Atención al público y audiovisual." },
+    { "kind": "parque", "name": "Centro de Información La Fonseya", "town": "Oseja de Sajambre", "lat": 43.13617, "lon": -5.03793, "phone": "696 137 464" },
+
+    { "kind": "salud", "name": "Hospital del Oriente de Asturias Francisco Grande Covián", "town": "Arriondas", "lat": 43.3818, "lon": -5.1848, "note": "Hospital de referencia de la vertiente asturiana." },
+    { "kind": "salud", "name": "Centro de Salud de Cangas de Onís", "town": "Cangas de Onís", "lat": 43.3495, "lon": -5.1289 },
+    { "kind": "salud", "name": "Centro de Salud de Llanes", "town": "Llanes", "lat": 43.4233, "lon": -4.7563 },
+    { "kind": "salud", "name": "Consultorio de Arenas de Cabrales", "town": "Arenas de Cabrales", "lat": 43.303, "lon": -4.8135 },
+    { "kind": "salud", "name": "Consultorio de Benia de Onís", "town": "Benia de Onís", "lat": 43.3349, "lon": -4.9722 },
+    { "kind": "salud", "name": "Consultorio de Panes", "town": "Panes", "lat": 43.3225, "lon": -4.5842 },
+    { "kind": "salud", "name": "Centro de Salud Liébana", "town": "Potes", "lat": 43.1552, "lon": -4.6249 },
+    { "kind": "salud", "name": "Consultorio de Camaleño", "town": "Quintana, Camaleño", "lat": 43.1502, "lon": -4.6959 },
+    { "kind": "salud", "name": "Consultorio de Bejes", "town": "Bejes", "lat": 43.2419, "lon": -4.646 },
+    { "kind": "salud", "name": "Consultorio de Posada de Valdeón", "town": "Los Llanos de Valdeón", "lat": 43.1521, "lon": -4.9177 },
+    { "kind": "salud", "name": "Centro de Salud de Riaño", "town": "Riaño", "lat": 42.9749, "lon": -5.0004 },
+
+    { "kind": "bomberos", "name": "Parque de Bomberos de Cangas de Onís", "town": "Cangas de Onís", "lat": 43.3501, "lon": -5.1132 },
+    { "kind": "bomberos", "name": "Parque de Bomberos de Llanes", "town": "Llanes", "lat": 43.4069, "lon": -4.7596 },
+    { "kind": "bomberos", "name": "Parque de Bomberos de Tama", "town": "Tama, Cillorigo de Liébana", "lat": 43.1832, "lon": -4.601 },
+
+    { "kind": "guardia", "name": "Guardia Civil de Cangas de Onís", "town": "Cangas de Onís", "lat": 43.3515, "lon": -5.1212, "note": "En Cangas de Onís tiene su base un GREIM de la Guardia Civil." },
+    { "kind": "guardia", "name": "Guardia Civil, puesto auxiliar de Covadonga", "town": "Covadonga", "lat": 43.3081, "lon": -5.0563 },
+    { "kind": "guardia", "name": "Guardia Civil de Cabrales", "town": "Carreña de Cabrales", "lat": 43.3155, "lon": -4.847 },
+    { "kind": "guardia", "name": "Guardia Civil de Potes", "town": "Potes", "lat": 43.1532, "lon": -4.6223, "note": "El GREIM de Potes tiene su base en este cuartel." },
+    { "kind": "guardia", "name": "Guardia Civil de Panes", "town": "Panes", "lat": 43.3224, "lon": -4.5834 },
+    { "kind": "guardia", "name": "Guardia Civil de Llanes", "town": "Llanes", "lat": 43.4161, "lon": -4.7507 },
+    { "kind": "guardia", "name": "Guardia Civil de Riaño", "town": "Riaño", "lat": 42.9756, "lon": -5.0084 }
+  ]
+}
