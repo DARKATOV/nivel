@@ -1,31 +1,83 @@
 Copyright (c) 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados.
 All rights reserved.
 
-Los nombres «Nivel» y «Vereda» (nombre anterior), el diseño, el código fuente, los textos propios, los gráficos y la
-documentación de este repositorio, incluidos los conjuntos de datos de la carpeta data/ en su selección, estructura y textos propios, son propiedad exclusiva de Antonio Leonardo Pérez Pereira.
+NIVEL · AVISO DE DERECHOS Y CONDICIONES DE USO
+==============================================
 
-Se permite consultar el código y usar la web publicada con fines personales e informativos.
-No se concede ninguna otra licencia: queda prohibido copiar, modificar, distribuir, publicar,
-sublicenciar, vender o crear obras derivadas, total o parcialmente, sin autorización previa y por
-escrito del titular.
+1. Titular
+   Nivel (antes «Vereda») es un proyecto de Antonio Leonardo Pérez Pereira, que es el único
+   titular de todos los derechos de propiedad intelectual e industrial sobre él.
 
-The names "Nivel" and "Vereda" (former name), the design, source code, original texts, graphics and documentation in this
-repository, including the selection, structure and original texts of the datasets in data/, are the exclusive property of Antonio Leonardo Pérez Pereira. You may read the code and
-use the published website for personal, informational purposes. No other licence is granted:
-copying, modifying, distributing, publishing, sublicensing, selling or creating derivative works, in
-whole or in part, requires the prior written permission of the owner.
+2. Qué está protegido
+   a) El nombre «Nivel», el nombre anterior «Vereda», el logotipo de las curvas de nivel y la
+      identidad visual de la web, como signos distintivos del proyecto.
+   b) El código fuente, el diseño, la estructura de la web, los textos propios, los gráficos,
+      las ilustraciones y la documentación de este repositorio.
+   c) Las bases de datos de la carpeta data/ (senderos, estaciones, red segura, fauna, rutas,
+      planos y turismo): su selección, organización, estructura y textos propios, protegidas
+      como obra y por el derecho «sui generis» del fabricante de bases de datos (artículos 12
+      y 133 y siguientes del Texto Refundido de la Ley de Propiedad Intelectual, RDL 1/1996, y
+      Directiva 96/9/CE).
+   La firma «by Xato» identifica el proyecto con Xato; «Xato» es un signo de sus titulares y su
+   uso aquí no concede ningún derecho a terceros.
 
-Datos de terceros / third-party data, which keep their own licences:
-- Red de Parques Nacionales, Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO):
-  datos oficiales de los parques, resumidos y citados con enlace a la fuente.
-- Instituto Geográfico Nacional (IGN): mapa base y ortofoto PNOA, CC BY 4.0.
-- Agencia Estatal de Meteorología (AEMET): datos de sus estaciones, citando a AEMET como autora.
-- Instituto Geográfico Nacional y CNIG: Mapa Topográfico Nacional y planos enlazados, CC BY 4.0.
-- Open-Meteo: previsión y registro meteorológico, CC BY 4.0.
-- OpenStreetMap: situación de lugares, refugios, centros de salud, bomberos y Guardia Civil, ODbL.
-- Wikimedia Commons: fotos de fauna, con la licencia y autoría de cada imagen.
-- Wikiloc y reservarefugios.com: solo enlaces a sus webs; sus contenidos son de sus titulares.
-- Terrain Tiles (AWS Open Data): modelo de relieve.
-- MapLibre GL JS: biblioteca de mapas, licencia BSD-3-Clause, cargada desde su CDN.
+3. Qué se permite
+   Consultar el código en GitHub y usar la web publicada con fines personales, informativos y
+   no comerciales, sin modificarla.
 
-Contacto: https://atoperez.dev
+4. Qué no se permite sin autorización previa y por escrito del titular
+   - Copiar, modificar, adaptar, traducir, distribuir, publicar, sublicenciar, vender o crear
+     obras derivadas del código, el diseño, los textos o los datos, total o parcialmente.
+   - Extraer o reutilizar la totalidad o una parte sustancial de las bases de datos de data/,
+     o partes no sustanciales de forma repetida o sistemática, incluido el scraping, la copia
+     automatizada o la integración en otras webs, apps o servicios.
+   - Usar los nombres «Nivel» o «Vereda», el logotipo o una identidad visual que pueda
+     confundirse con la de Nivel en webs, apps, dominios, redes sociales o productos.
+   - Usar cualquier contenido de este repositorio o de la web para entrenar, ajustar o
+     alimentar sistemas de inteligencia artificial. El titular se reserva expresamente la
+     minería de textos y datos conforme al artículo 67.3 del Real Decreto-ley 24/2021 y al
+     artículo 4.3 de la Directiva (UE) 2019/790; la reserva también se declara de forma
+     legible por máquinas en la web (metaetiqueta tdm-reservation).
+
+5. Datos de terceros
+   Los datos de terceros conservan su licencia y su autoría, y se citan en cada apartado:
+   - Red de Parques Nacionales, Ministerio para la Transición Ecológica y el Reto Demográfico
+     (MITECO): datos oficiales de los parques, resumidos y citados con enlace a la fuente.
+   - Agencia Estatal de Meteorología (AEMET): datos de sus estaciones, citando a AEMET como
+     autora.
+   - Instituto Geográfico Nacional y CNIG: mapa base, Mapa Topográfico Nacional, ortofoto PNOA
+     y planos enlazados, CC BY 4.0.
+   - Open-Meteo: previsión y registro meteorológico, CC BY 4.0.
+   - OpenStreetMap: situación de lugares, refugios, centros de salud, bomberos y Guardia Civil,
+     ODbL.
+   - Terrain Tiles (AWS Open Data): modelo de relieve.
+   - Wikimedia Commons: fotos de fauna, con la licencia y la autoría de cada imagen.
+   - Wikiloc y reservarefugios.com: solo enlaces a sus webs; sus contenidos son de sus titulares.
+   - MapLibre GL JS: biblioteca de mapas, licencia BSD-3-Clause, cargada desde su CDN.
+   Estas condiciones no limitan los derechos que esas licencias conceden sobre los datos
+   originales; solo protegen la aportación propia de Nivel.
+
+6. Contribuciones
+   Cualquier contribución aceptada en este repositorio cede al titular los derechos necesarios
+   para usarla, modificarla y explotarla dentro de Nivel.
+
+7. Ley y contacto
+   Se rige por la ley española. Para pedir autorización o comunicar un uso no permitido:
+   https://atoperez.dev
+
+
+NIVEL · RIGHTS NOTICE (ENGLISH SUMMARY)
+=======================================
+
+Nivel (formerly "Vereda") is owned by Antonio Leonardo Pérez Pereira. The names "Nivel" and
+"Vereda", the logo and visual identity, the source code, design, original texts, graphics,
+documentation and the databases in data/ (their selection, arrangement and original texts,
+also protected by the sui generis database right) are his exclusive property.
+
+You may read the code and use the published website for personal, informational,
+non-commercial purposes. Without prior written permission you may not copy, modify, distribute,
+publish, sublicense, sell or create derivative works; extract or reuse substantial parts of the
+databases (including scraping); use the names, logo or a confusingly similar identity; or use any
+content to train or feed artificial intelligence systems. Text and data mining is expressly
+reserved under Article 4(3) of Directive (EU) 2019/790. Third-party data keep their own licences
+(listed above). Spanish law applies.

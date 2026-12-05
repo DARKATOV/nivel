@@ -228,7 +228,9 @@ export function aboutView() {
     <h2>Privacidad</h2>
     <p>Nivel no usa cookies, no tiene cuentas y no recoge datos personales. Para mostrar el tiempo, tu navegador pide la previsión del lugar elegido directamente a Open-Meteo, y las fotos de fauna a Wikipedia. Si guardas el parque sin conexión, los mapas y datos se quedan solo en tu dispositivo.</p>
     <h2>Derechos</h2>
-    <p>© 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados sobre el nombre, el diseño, el código y los textos propios de Nivel. Los datos de terceros conservan sus licencias.</p>
+    <p>© 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados sobre el nombre Nivel (antes Vereda), el logotipo, el diseño, el código, los textos propios y las bases de datos del proyecto, que además están protegidas por el derecho del fabricante de bases de datos.</p>
+    <p>Puedes usar la web para informarte y planificar tus visitas. No está permitido copiarla, extraer sus datos de forma masiva o sistemática, reutilizar el nombre o la imagen de Nivel ni usar sus contenidos para entrenar sistemas de inteligencia artificial sin autorización por escrito: la minería de textos y datos queda expresamente reservada. Los datos de terceros conservan sus licencias.</p>
+    <p><a href="https://github.com/DARKATOV/vereda/blob/main/LICENSE" target="_blank" rel="noopener">Aviso de derechos completo</a></p>
   </article>`;
 }
 

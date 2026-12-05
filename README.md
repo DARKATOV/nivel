@@ -85,4 +85,12 @@ npm test
 
 ## Derechos
 
-© 2026 Antonio Leonardo Pérez Pereira. **Todos los derechos reservados.** El código es visible, pero no se concede licencia de uso, copia ni modificación. Consulta [LICENSE](LICENSE).
+© 2026 Antonio Leonardo Pérez Pereira. **Todos los derechos reservados.**
+
+- El nombre **Nivel** (antes Vereda), el logotipo, el diseño, el código, los textos propios y las bases de datos de `data/` son propiedad exclusiva del titular.
+- El código es visible, pero **no se concede licencia** de uso, copia, modificación ni distribución.
+- Las bases de datos están protegidas también por el derecho del fabricante de bases de datos: no se permite extraerlas ni reutilizarlas, tampoco con scraping.
+- **Minería de textos y datos y entrenamiento de IA reservados** (art. 67.3 RDL 24/2021 y art. 4.3 Directiva (UE) 2019/790).
+- Los datos de terceros conservan sus licencias.
+
+Condiciones completas en [LICENSE](LICENSE).
