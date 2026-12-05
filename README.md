@@ -4,11 +4,11 @@
 
 <p align="center">
   Guía gratuita e independiente de los parques nacionales de España con información de fuentes oficiales del Estado: mapa 3D, estaciones de AEMET, senderos oficiales, refugios con reserva, fauna, red segura y uso sin conexión.<br>
-  <a href="https://darkatov.github.io/vereda/"><strong>Abrir Nivel »</strong></a>
+  <a href="https://darkatov.github.io/nivel/"><strong>Abrir Nivel »</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DARKATOV/vereda/actions/workflows/ci.yml"><img src="https://github.com/DARKATOV/vereda/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/DARKATOV/nivel/actions/workflows/ci.yml"><img src="https://github.com/DARKATOV/nivel/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/parques-15-3e5a3a" alt="15 parques nacionales">
   <img src="https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-d9822b" alt="Todos los derechos reservados">
 </p>

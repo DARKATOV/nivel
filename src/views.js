@@ -230,7 +230,7 @@ export function aboutView() {
     <h2>Derechos</h2>
     <p>© 2026 Antonio Leonardo Pérez Pereira. Todos los derechos reservados sobre el nombre Nivel (antes Vereda), el logotipo, el diseño, el código, los textos propios y las bases de datos del proyecto, que además están protegidas por el derecho del fabricante de bases de datos.</p>
     <p>Puedes usar la web para informarte y planificar tus visitas. No está permitido copiarla, extraer sus datos de forma masiva o sistemática, reutilizar el nombre o la imagen de Nivel ni usar sus contenidos para entrenar sistemas de inteligencia artificial sin autorización por escrito: la minería de textos y datos queda expresamente reservada. Los datos de terceros conservan sus licencias.</p>
-    <p><a href="https://github.com/DARKATOV/vereda/blob/main/LICENSE" target="_blank" rel="noopener">Aviso de derechos completo</a></p>
+    <p><a href="https://github.com/DARKATOV/nivel/blob/main/LICENSE" target="_blank" rel="noopener">Aviso de derechos completo</a></p>
   </article>`;
 }
 

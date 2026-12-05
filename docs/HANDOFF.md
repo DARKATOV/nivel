@@ -6,7 +6,7 @@ Actualizado: 5 de diciembre de 2026 · rama `feat/nivel`
 
 Nivel, by Xato: web gratuita e independiente de los 15 parques nacionales de España, con información de fuentes oficiales del Estado (Red de Parques Nacionales / MITECO, AEMET, IGN-CNIG). Es el paso previo a la app. Todavía **sin enlace a Xato Trailheads**: solo la firma «by Xato».
 
-- Web: https://darkatov.github.io/vereda/ (GitHub Pages desde `main`)
+- Web: https://darkatov.github.io/nivel/ (GitHub Pages desde `main`)
 - Sin build: HTML, CSS y módulos ES. `npm start` sirve en http://localhost:8080 y `npm test` pasa las pruebas.
 
 ## Qué se hizo en esta rama
@@ -36,7 +36,7 @@ Todo lo nuevo está en `data/picos-de-europa/*.json`, versionado en el repo y va
 ## Pendiente (ver issues)
 
 - Observaciones oficiales de AEMET con API key mediante GitHub Action.
-- Renombrar el repositorio `vereda` → `nivel` (cambia la URL de GitHub Pages).
+- Hecho: repositorio renombrado a `nivel`; la web está en https://darkatov.github.io/nivel/. La dirección antigua /vereda/ ya no funciona.
 - Iconos PNG 192/512 para la instalación de la PWA en todos los móviles.
 - Extender estaciones, senderos, fauna y red segura al resto de parques.
 - Coordenadas de inicio para los senderos que aún no las tienen.
